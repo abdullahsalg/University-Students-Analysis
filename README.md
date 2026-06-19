@@ -80,9 +80,13 @@ University-Students-Analysis/
 └── students_analysis_for_powerbi.xlsx
 ```
 
-## 👤 Author
+
+## 👨‍💻 Author
 
 Abdullah Salem Alghamdi
-cs.abdullahalghamdi@gmail.com
+
+📧 cs.abdullahalghamdi@gmail.com
+
+🔗 LinkedIn:
 https://www.linkedin.com/in/Abdullah-Alghamdi-DataAnalyst-CS
  
